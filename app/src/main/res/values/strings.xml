@@ -39,4 +39,63 @@
     <string name="settings_empty_note">Các tùy chọn cài đặt sẽ được bổ sung sau.</string>
     <string name="about_empty_note">Thông tin giới thiệu ứng dụng sẽ được cập nhật sau.</string>
     <string name="about_offline_badge">Hoạt động ngoại tuyến</string>
+
+    <!-- Schedule -->
+    <string name="day_mon_short">T2</string>
+    <string name="day_tue_short">T3</string>
+    <string name="day_wed_short">T4</string>
+    <string name="day_thu_short">T5</string>
+    <string name="day_fri_short">T6</string>
+    <string name="day_sat_short">T7</string>
+    <string name="day_sun_short">CN</string>
+
+    <string name="day_mon_full">Thứ 2</string>
+    <string name="day_tue_full">Thứ 3</string>
+    <string name="day_wed_full">Thứ 4</string>
+    <string name="day_thu_full">Thứ 5</string>
+    <string name="day_fri_full">Thứ 6</string>
+    <string name="day_sat_full">Thứ 7</string>
+    <string name="day_sun_full">Chủ nhật</string>
+
+    <string name="schedule_session_count">%1$d buổi học</string>
+    <string name="schedule_empty_day_title">Không có buổi học %1$s</string>
+    <string name="schedule_empty_day_subtitle">Nhấn nút + để thêm buổi học vào lịch của bạn.</string>
+    <string name="schedule_add_title">Thêm buổi học</string>
+    <string name="schedule_edit_title">Sửa buổi học</string>
+    <string name="schedule_field_subject">Tên môn học *</string>
+    <string name="schedule_field_subject_hint">Ví dụ: Lập trình Android</string>
+    <string name="schedule_field_day">Thứ</string>
+    <string name="schedule_field_start_time">Giờ bắt đầu</string>
+    <string name="schedule_field_end_time">Giờ kết thúc</string>
+    <string name="schedule_field_room">Phòng học</string>
+    <string name="schedule_field_room_hint">Ví dụ: A201</string>
+    <string name="schedule_field_lecturer">Giảng viên (tùy chọn)</string>
+    <string name="schedule_field_lecturer_hint">Ví dụ: ThS. Nguyễn Văn A</string>
+    <string name="schedule_field_color">Màu đánh dấu</string>
+
+    <string name="schedule_error_subject_required">Vui lòng nhập tên môn học.</string>
+    <string name="schedule_error_invalid_time">Giờ kết thúc phải sau giờ bắt đầu.</string>
+
+    <string name="schedule_overlap_title">Trùng giờ học</string>
+    <string name="schedule_overlap_message">Buổi học này bị trùng giờ với các buổi sau vào %1$s:</string>
+    <string name="schedule_overlap_confirm">Vẫn lưu</string>
+    <string name="schedule_overlap_review">Kiểm tra lại</string>
+
+    <string name="schedule_delete_title">Xóa buổi học?</string>
+    <string name="schedule_delete_message">Bạn có chắc muốn xóa môn “%1$s” (%2$s – %3$s, %4$s) không?</string>
+
+    <string name="schedule_time_picker_start_title">Chọn giờ bắt đầu</string>
+    <string name="schedule_time_picker_end_title">Chọn giờ kết thúc</string>
+    <string name="schedule_room_prefix">Phòng %1$s</string>
+
+    <string name="action_add">Thêm</string>
+    <string name="action_save">Lưu</string>
+    <string name="action_cancel">Hủy</string>
+    <string name="action_delete">Xóa</string>
+    <string name="action_confirm">Xác nhận</string>
+
+    <string name="cd_add_session">Thêm buổi học</string>
+    <string name="cd_delete_session">Xóa buổi học</string>
+    <string name="cd_toggle_time_input">Chuyển kiểu nhập giờ</string>
+    <string name="cd_color_option">Màu %1$d</string>
 </resources>

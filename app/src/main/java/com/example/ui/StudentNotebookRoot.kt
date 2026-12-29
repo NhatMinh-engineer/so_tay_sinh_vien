@@ -28,6 +28,7 @@ import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import androidx.lifecycle.viewmodel.compose.viewModel
 import androidx.navigation.NavDestination.Companion.hierarchy
 import androidx.navigation.NavGraph.Companion.findStartDestination
 import androidx.navigation.compose.NavHost
@@ -35,6 +36,7 @@ import androidx.navigation.compose.composable
 import androidx.navigation.compose.currentBackStackEntryAsState
 import androidx.navigation.compose.rememberNavController
 import com.example.R
+import com.example.data.repository.StudentNotebookRepository
 import com.example.ui.navigation.AppRoutes
 import com.example.ui.navigation.BottomNavTab
 import com.example.ui.screens.about.AboutScreen
@@ -42,12 +44,14 @@ import com.example.ui.screens.deadline.DeadlineScreen
 import com.example.ui.screens.grades.GradesScreen
 import com.example.ui.screens.home.HomeScreen
 import com.example.ui.screens.schedule.ScheduleScreen
+import com.example.ui.screens.schedule.ScheduleViewModel
 import com.example.ui.screens.settings.SettingsScreen
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun StudentNotebookRoot(
     viewModel: AppViewModel,
+    repository: StudentNotebookRepository,
     modifier: Modifier = Modifier,
 ) {
     // Observe Room-backed overview state so DB initialization & default settings row run on launch.
@@ -185,7 +189,10 @@ fun StudentNotebookRoot(
                 HomeScreen()
             }
             composable(AppRoutes.SCHEDULE) {
-                ScheduleScreen()
+                val scheduleViewModel: ScheduleViewModel = viewModel(
+                    factory = ScheduleViewModel.provideFactory(repository),
+                )
+                ScheduleScreen(viewModel = scheduleViewModel)
             }
             composable(AppRoutes.DEADLINE) {
                 DeadlineScreen()

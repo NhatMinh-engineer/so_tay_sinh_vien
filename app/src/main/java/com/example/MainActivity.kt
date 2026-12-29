@@ -19,7 +19,10 @@ class MainActivity : ComponentActivity() {
                 val appViewModel: AppViewModel = viewModel(
                     factory = AppViewModel.provideFactory(repository),
                 )
-                StudentNotebookRoot(viewModel = appViewModel)
+                StudentNotebookRoot(
+                    viewModel = appViewModel,
+                    repository = repository,
+                )
             }
         }
     }
