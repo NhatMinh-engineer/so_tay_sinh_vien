@@ -1,0 +1,6 @@
+{
+  "name": "Sổ tay sinh viên",
+  "description": "Ứng dụng offline giúp sinh viên quản lý thời khóa biểu, deadline và điểm số.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

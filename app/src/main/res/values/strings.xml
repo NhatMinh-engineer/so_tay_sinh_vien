@@ -1,0 +1,42 @@
+<resources>
+    <string name="app_name">Sổ tay sinh viên</string>
+
+    <!-- Navigation Tabs -->
+    <string name="tab_home">Trang chủ</string>
+    <string name="tab_schedule">Lịch học</string>
+    <string name="tab_deadline">Deadline</string>
+    <string name="tab_grades">Điểm</string>
+
+    <!-- Screen Titles -->
+    <string name="title_home">Trang chủ</string>
+    <string name="title_schedule">Lịch học</string>
+    <string name="title_deadline">Deadline</string>
+    <string name="title_grades">Điểm</string>
+    <string name="title_settings">Cài đặt</string>
+    <string name="title_about">Giới thiệu</string>
+
+    <!-- Content Descriptions -->
+    <string name="cd_open_settings">Mở Cài đặt</string>
+    <string name="cd_navigate_back">Quay lại</string>
+    <string name="cd_open_about">Mở Giới thiệu</string>
+
+    <!-- Empty States -->
+    <string name="empty_home_title">Chưa có dữ liệu hôm nay</string>
+    <string name="empty_home_subtitle">Lịch học, deadline sắp tới và tóm tắt điểm số của bạn sẽ hiển thị tại đây.</string>
+
+    <string name="empty_schedule_title">Chưa có lịch học</string>
+    <string name="empty_schedule_subtitle">Thời khóa biểu theo ngày và tuần của bạn hiện đang trống.</string>
+
+    <string name="empty_deadline_title">Chưa có deadline nào</string>
+    <string name="empty_deadline_subtitle">Bài tập, lịch thi và công việc quan trọng sẽ được quản lý tại đây.</string>
+
+    <string name="empty_grades_title">Chưa có học kỳ hay môn học</string>
+    <string name="empty_grades_subtitle">Thêm học kỳ và điểm môn học để theo dõi kết quả học tập của bạn.</string>
+
+    <!-- Settings & About -->
+    <string name="settings_about_item">Giới thiệu</string>
+    <string name="settings_about_subtitle">Thông tin ứng dụng</string>
+    <string name="settings_empty_note">Các tùy chọn cài đặt sẽ được bổ sung sau.</string>
+    <string name="about_empty_note">Thông tin giới thiệu ứng dụng sẽ được cập nhật sau.</string>
+    <string name="about_offline_badge">Hoạt động ngoại tuyến</string>
+</resources>
