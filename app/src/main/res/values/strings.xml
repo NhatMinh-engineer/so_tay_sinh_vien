@@ -98,4 +98,142 @@
     <string name="cd_delete_session">Xóa buổi học</string>
     <string name="cd_toggle_time_input">Chuyển kiểu nhập giờ</string>
     <string name="cd_color_option">Màu %1$d</string>
+
+    <!-- Deadline -->
+    <string name="deadline_filter_pending">Chưa xong</string>
+    <string name="deadline_filter_done">Đã xong</string>
+    <string name="deadline_filter_all">Tất cả</string>
+
+    <string name="deadline_type_assignment">Bài tập</string>
+    <string name="deadline_type_exam">Thi</string>
+    <string name="deadline_type_other">Khác</string>
+
+    <string name="deadline_add_title">Thêm deadline</string>
+    <string name="deadline_edit_title">Sửa deadline</string>
+    <string name="deadline_field_title">Tiêu đề *</string>
+    <string name="deadline_field_title_hint">Ví dụ: Nộp báo cáo bài tập lớn</string>
+    <string name="deadline_field_type">Loại</string>
+    <string name="deadline_field_subject">Môn học</string>
+    <string name="deadline_field_subject_hint">Ví dụ: Cơ sở dữ liệu</string>
+    <string name="deadline_field_due_date">Ngày hạn</string>
+    <string name="deadline_field_due_time">Giờ hạn</string>
+    <string name="deadline_field_note">Ghi chú</string>
+    <string name="deadline_field_note_hint">Nội dung cần chuẩn bị, yêu cầu nộp…</string>
+    <string name="deadline_field_done">Đã hoàn thành</string>
+
+    <string name="deadline_error_title_required">Vui lòng nhập tiêu đề.</string>
+
+    <string name="deadline_date_picker_title">Chọn ngày hạn</string>
+    <string name="deadline_time_picker_title">Chọn giờ hạn</string>
+
+    <string name="deadline_overdue">Quá hạn</string>
+    <string name="deadline_remaining_days">Còn %1$d ngày</string>
+    <string name="deadline_remaining_hours">Còn %1$d giờ</string>
+    <string name="deadline_remaining_minutes">Còn %1$d phút</string>
+    <string name="deadline_remaining_less_minute">Còn dưới 1 phút</string>
+    <string name="deadline_status_done">Đã xong</string>
+
+    <string name="deadline_empty_pending_title">Không có deadline đang chờ</string>
+    <string name="deadline_empty_pending_subtitle">Nhấn nút + để thêm bài tập, lịch thi hoặc việc cần làm.</string>
+    <string name="deadline_empty_done_title">Chưa có mục đã xong</string>
+    <string name="deadline_empty_done_subtitle">Đánh dấu checkbox ở các deadline đã hoàn thành để lưu tại đây.</string>
+
+    <string name="deadline_delete_title">Xóa deadline?</string>
+    <string name="deadline_delete_message">Bạn có chắc muốn xóa “%1$s” không?</string>
+
+    <string name="cd_add_deadline">Thêm deadline</string>
+    <string name="cd_delete_deadline">Xóa deadline</string>
+    <string name="cd_toggle_deadline_done">Đánh dấu hoàn thành</string>
+
+    <!-- Grades -->
+    <string name="grades_no_score">Chưa có điểm</string>
+    <string name="grades_cumulative_gpa">GPA tích lũy</string>
+    <string name="grades_accumulated_credits">Tín chỉ tích lũy</string>
+    <string name="grades_credits_short">%1$d TC</string>
+    <string name="grades_rank_label">Xếp loại</string>
+    <string name="grades_disclaimer">Kết quả chỉ để tham khảo, hãy đối chiếu với phòng Đào tạo</string>
+
+    <string name="grades_warning_title">Cảnh báo học tập</string>
+    <string name="grades_warning_year_n">Năm %1$d</string>
+    <string name="grades_warning_year_4_plus">Năm 4 trở lên</string>
+    <string name="grades_warning_message">%1$s: GPA tích lũy %2$s thấp hơn mức tối thiểu %3$s.</string>
+
+    <string name="grades_semester_add_title">Thêm học kỳ</string>
+    <string name="grades_semester_rename_title">Đổi tên học kỳ</string>
+    <string name="grades_semester_name_label">Tên học kỳ *</string>
+    <string name="grades_semester_name_hint">Ví dụ: Học kỳ 1 (2025-2026)</string>
+    <string name="grades_semester_name_error">Vui lòng nhập tên học kỳ.</string>
+    <string name="grades_semester_delete_title">Xóa học kỳ?</string>
+    <string name="grades_semester_delete_message">Xóa học kỳ “%1$s” sẽ xóa toàn bộ các môn học trong kỳ này (%2$d môn). Bạn có chắc muốn tiếp tục?</string>
+    <string name="grades_semester_empty">Chưa có môn học trong kỳ này.</string>
+    <string name="grades_semester_gpa_label">GPA kỳ: %1$s</string>
+    <string name="grades_add_semester">Thêm học kỳ</string>
+    <string name="grades_add_course">Thêm môn học</string>
+
+    <string name="grades_course_add_title">Thêm môn học</string>
+    <string name="grades_course_edit_title">Sửa môn học</string>
+    <string name="grades_course_name_label">Tên môn học *</string>
+    <string name="grades_course_name_hint">Ví dụ: Cấu trúc dữ liệu</string>
+    <string name="grades_course_name_error">Vui lòng nhập tên môn học.</string>
+    <string name="grades_course_code_label">Mã môn (tùy chọn)</string>
+    <string name="grades_course_code_hint">Ví dụ: IT101</string>
+    <string name="grades_course_credits_label">Số tín chỉ *</string>
+    <string name="grades_course_credits_error">Số tín chỉ phải là số nguyên lớn hơn 0.</string>
+    <string name="grades_input_mode_label">Cách nhập điểm</string>
+    <string name="grades_input_mode_final">Điểm hệ 10</string>
+    <string name="grades_input_mode_process_exam">QT &amp; Thi (40/60)</string>
+    <string name="grades_score_final_label">Điểm học phần (0 – 10) *</string>
+    <string name="grades_score_process_label">Điểm quá trình (40%) *</string>
+    <string name="grades_score_exam_label">Điểm thi (60%) *</string>
+    <string name="grades_score_error">Nhập điểm hợp lệ từ 0 đến 10.</string>
+    <string name="grades_preview_title">Xem trước kết quả</string>
+    <string name="grades_preview_detail">Hệ 10: %1$s  •  Chữ: %2$s  •  Hệ 4: %3$s</string>
+    <string name="grades_course_delete_title">Xóa môn học?</string>
+    <string name="grades_course_delete_message">Bạn có chắc muốn xóa môn “%1$s” khỏi học kỳ này không?</string>
+    <string name="grades_process_exam_breakdown">QT %1$s • Thi %2$s</string>
+
+    <string name="grades_empty_title">Chưa có điểm</string>
+    <string name="grades_empty_subtitle">Nhấn nút + để thêm học kỳ đầu tiên và bắt đầu theo dõi GPA của bạn.</string>
+
+    <string name="cd_add_semester">Thêm học kỳ</string>
+    <string name="cd_rename_semester">Đổi tên học kỳ</string>
+    <string name="cd_delete_semester">Xóa học kỳ</string>
+    <string name="cd_delete_course">Xóa môn học</string>
+    <string name="cd_expand_semester">Thu gọn hoặc mở rộng học kỳ</string>
+
+    <!-- Settings credits per year -->
+    <string name="settings_academic_section">Thiết lập học tập</string>
+    <string name="settings_credits_per_year_label">Số tín chỉ trung bình mỗi năm (M)</string>
+    <string name="settings_credits_per_year_helper">Dùng để xác định năm học và ngưỡng cảnh báo học tập (mặc định 32).</string>
+    <string name="settings_credits_per_year_error">Vui lòng nhập số nguyên lớn hơn 0.</string>
+    <string name="settings_credits_saved">Đã lưu cài đặt.</string>
+
+    <!-- Home Dashboard -->
+    <string name="home_greeting_morning">Chào buổi sáng</string>
+    <string name="home_greeting_noon">Chào buổi trưa</string>
+    <string name="home_greeting_afternoon">Chào buổi chiều</string>
+    <string name="home_greeting_evening">Chào buổi tối</string>
+    <string name="home_today_date">%1$s, %2$s</string>
+
+    <string name="home_section_schedule">Lịch học hôm nay</string>
+    <string name="home_section_deadlines">Deadline sắp tới</string>
+    <string name="home_section_gpa">Tổng quan điểm số</string>
+    <string name="home_see_all">Xem tất cả</string>
+
+    <string name="home_session_ongoing">Đang diễn ra</string>
+    <string name="home_session_upcoming">Sắp tới</string>
+
+    <string name="home_empty_schedule_title">Hôm nay không có lịch học</string>
+    <string name="home_empty_schedule_subtitle">Chạm để xem cả tuần hoặc thêm buổi học mới.</string>
+    <string name="home_empty_deadline_title">Không có deadline đang chờ</string>
+    <string name="home_empty_deadline_subtitle">Chạm để thêm bài tập, lịch thi hoặc việc cần làm.</string>
+    <string name="home_empty_gpa_subtitle">Chạm để thêm học kỳ và bắt đầu theo dõi điểm số.</string>
+
+    <!-- About Content -->
+    <string name="about_label_author">Tác giả</string>
+    <string name="about_value_author">Nguyễn Hữu Nhật Minh</string>
+    <string name="about_label_student_id">MSSV</string>
+    <string name="about_value_student_id">K235480106097</string>
+    <string name="about_label_class">Lớp</string>
+    <string name="about_value_class">59KMT</string>
 </resources>

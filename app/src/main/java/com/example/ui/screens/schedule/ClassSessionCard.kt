@@ -152,6 +152,7 @@ fun ClassSessionCard(
                             Row(
                                 verticalAlignment = Alignment.CenterVertically,
                                 horizontalArrangement = Arrangement.spacedBy(3.dp),
+                                modifier = Modifier.weight(1f, fill = false),
                             ) {
                                 Icon(
                                     imageVector = Icons.Outlined.Room,

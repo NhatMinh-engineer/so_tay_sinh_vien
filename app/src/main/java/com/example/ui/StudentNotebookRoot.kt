@@ -41,11 +41,15 @@ import com.example.ui.navigation.AppRoutes
 import com.example.ui.navigation.BottomNavTab
 import com.example.ui.screens.about.AboutScreen
 import com.example.ui.screens.deadline.DeadlineScreen
+import com.example.ui.screens.deadline.DeadlineViewModel
 import com.example.ui.screens.grades.GradesScreen
+import com.example.ui.screens.grades.GradesViewModel
 import com.example.ui.screens.home.HomeScreen
+import com.example.ui.screens.home.HomeViewModel
 import com.example.ui.screens.schedule.ScheduleScreen
 import com.example.ui.screens.schedule.ScheduleViewModel
 import com.example.ui.screens.settings.SettingsScreen
+import com.example.ui.screens.settings.SettingsViewModel
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -71,6 +75,16 @@ fun StudentNotebookRoot(
         AppRoutes.SETTINGS -> stringResource(R.string.title_settings)
         AppRoutes.ABOUT -> stringResource(R.string.title_about)
         else -> stringResource(currentTab?.titleRes ?: R.string.title_home)
+    }
+
+    val navigateToTab: (String) -> Unit = { route ->
+        navController.navigate(route) {
+            popUpTo(navController.graph.findStartDestination().id) {
+                saveState = true
+            }
+            launchSingleTop = true
+            restoreState = true
+        }
     }
 
     Scaffold(
@@ -137,15 +151,7 @@ fun StudentNotebookRoot(
                         val label = stringResource(tab.labelRes)
                         NavigationBarItem(
                             selected = selected,
-                            onClick = {
-                                navController.navigate(tab.route) {
-                                    popUpTo(navController.graph.findStartDestination().id) {
-                                        saveState = true
-                                    }
-                                    launchSingleTop = true
-                                    restoreState = true
-                                }
-                            },
+                            onClick = { navigateToTab(tab.route) },
                             icon = {
                                 Icon(
                                     imageVector = if (selected) tab.selectedIcon else tab.unselectedIcon,
@@ -186,7 +192,15 @@ fun StudentNotebookRoot(
             popExitTransition = { ExitTransition.None },
         ) {
             composable(AppRoutes.HOME) {
-                HomeScreen()
+                val homeViewModel: HomeViewModel = viewModel(
+                    factory = HomeViewModel.provideFactory(repository),
+                )
+                HomeScreen(
+                    viewModel = homeViewModel,
+                    onOpenSchedule = { navigateToTab(AppRoutes.SCHEDULE) },
+                    onOpenDeadlines = { navigateToTab(AppRoutes.DEADLINE) },
+                    onOpenGrades = { navigateToTab(AppRoutes.GRADES) },
+                )
             }
             composable(AppRoutes.SCHEDULE) {
                 val scheduleViewModel: ScheduleViewModel = viewModel(
@@ -195,13 +209,23 @@ fun StudentNotebookRoot(
                 ScheduleScreen(viewModel = scheduleViewModel)
             }
             composable(AppRoutes.DEADLINE) {
-                DeadlineScreen()
+                val deadlineViewModel: DeadlineViewModel = viewModel(
+                    factory = DeadlineViewModel.provideFactory(repository),
+                )
+                DeadlineScreen(viewModel = deadlineViewModel)
             }
             composable(AppRoutes.GRADES) {
-                GradesScreen()
+                val gradesViewModel: GradesViewModel = viewModel(
+                    factory = GradesViewModel.provideFactory(repository),
+                )
+                GradesScreen(viewModel = gradesViewModel)
             }
             composable(AppRoutes.SETTINGS) {
+                val settingsViewModel: SettingsViewModel = viewModel(
+                    factory = SettingsViewModel.provideFactory(repository),
+                )
                 SettingsScreen(
+                    viewModel = settingsViewModel,
                     onOpenAbout = {
                         navController.navigate(AppRoutes.ABOUT) {
                             launchSingleTop = true

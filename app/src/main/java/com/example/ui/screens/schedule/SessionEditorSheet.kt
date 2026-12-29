@@ -11,6 +11,7 @@ import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.imePadding
 import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
@@ -49,7 +50,7 @@ import androidx.compose.material3.rememberTimePickerState
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
-import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -87,7 +88,10 @@ fun SessionEditorSheet(
     onDismiss: () -> Unit,
 ) {
     val sheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true)
-    var activeTimePicker by remember { mutableStateOf<TimePickerTarget?>(null) }
+    var activeTimePickerName by rememberSaveable { mutableStateOf<String?>(null) }
+    val activeTimePicker = activeTimePickerName?.let { name ->
+        runCatching { TimePickerTarget.valueOf(name) }.getOrNull()
+    }
 
     ModalBottomSheet(
         onDismissRequest = onDismiss,
@@ -97,6 +101,7 @@ fun SessionEditorSheet(
         Column(
             modifier = Modifier
                 .fillMaxWidth()
+                .imePadding()
                 .verticalScroll(rememberScrollState())
                 .padding(horizontal = 20.dp)
                 .padding(bottom = 20.dp)
@@ -175,7 +180,7 @@ fun SessionEditorSheet(
                         label = stringResource(R.string.schedule_field_start_time),
                         minuteOfDay = state.startMinute,
                         isError = state.timeError,
-                        onClick = { activeTimePicker = TimePickerTarget.START },
+                        onClick = { activeTimePickerName = TimePickerTarget.START.name },
                         modifier = Modifier
                             .weight(1f)
                             .testTag("session_start_time_button"),
@@ -184,7 +189,7 @@ fun SessionEditorSheet(
                         label = stringResource(R.string.schedule_field_end_time),
                         minuteOfDay = state.endMinute,
                         isError = state.timeError,
-                        onClick = { activeTimePicker = TimePickerTarget.END },
+                        onClick = { activeTimePickerName = TimePickerTarget.END.name },
                         modifier = Modifier
                             .weight(1f)
                             .testTag("session_end_time_button"),
@@ -370,9 +375,9 @@ fun SessionEditorSheet(
                     TimePickerTarget.START -> onStartMinuteChange(totalMinutes)
                     TimePickerTarget.END -> onEndMinuteChange(totalMinutes)
                 }
-                activeTimePicker = null
+                activeTimePickerName = null
             },
-            onDismiss = { activeTimePicker = null },
+            onDismiss = { activeTimePickerName = null },
         )
     }
 }
@@ -452,7 +457,7 @@ private fun ScheduleTimePickerDialog(
         initialMinute = initialMinute.coerceIn(0, 59),
         is24Hour = true,
     )
-    var showDial by remember { mutableStateOf(true) }
+    var showDial by rememberSaveable { mutableStateOf(true) }
 
     AlertDialog(
         onDismissRequest = onDismiss,
