@@ -94,7 +94,7 @@ Nhiều sinh viên cần một công cụ gọn nhẹ, không cần tạo tài k
 1. Clone hoặc tải mã nguồn dự án về máy.
 2. Mở thư mục dự án bằng **Android Studio** (hỗ trợ AGP `9.1.1` và `compileSdk 37`).
 3. Chờ Android Studio đồng bộ **Gradle** (tự tải thư viện từ `google()` và `mavenCentral()`).
-4. **Lưu ý về cấu hình ký (`signingConfigs`)**: File `app/build.gradle.kts` đang giữ sẵn cấu hình ký `debugConfig` tham chiếu `${rootDir}/debug.keystore` để tương thích môi trường AI Studio. Nếu máy bạn chưa có file `debug.keystore` ở thư mục gốc khi build debug trên Android Studio, hãy tạo/cung cấp file đó hoặc gỡ dòng `signingConfig = signingConfigs.getByName("debugConfig")` trong `buildTypes.debug` để dùng khóa ký debug mặc định của Android.
+4. Bản debug dùng khóa ký mặc định của Android, clone về là build được, không cần file keystore.
 5. Chọn thiết bị thật hoặc máy ảo (Android 7.0 / API 24 trở lên) và nhấn **Run** (`Shift + F10`).
 
 ### Build và chạy unit test bằng dòng lệnh
